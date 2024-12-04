@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandaue: Events & Festivals</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <style>
+        * 
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body, html
+        {
+            font-family: 'Poppins', serif;
+            margin: 0;
+            padding: 0;
+            color: #f4f4f4;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+            overflow: auto;
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        .blue-bar 
+        {
+            background: linear-gradient(
+                rgba(24, 4, 86, 0.7), 
+                rgba(24, 4, 86, 0.001)
+            );
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+        .content 
+        {
+            padding: 100px 70px 100px 70px;
+            background-image: url("c:/Users/User/Desktop/129100-Cebu.avif");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            min-height: 100vh; 
+            text-align: center;
+            
+        }
+
+        .content h1, h2 
+        {
+            text-align: center;
+            margin-bottom: 20px;
+            text-shadow: 
+                2px 2px 0px black,  
+                -2px 2px 0px black,  
+                2px -2px 0px black,  
+                -2px -2px 0px black,
+                0px 0px 10px black; 
+        }
+
+        .content p
+        {
+            color: white;
+            font-size: 1rem;
+            text-shadow: 
+                2px 2px 0px black,   
+                -2px 2px 0px black,  
+                2px -2px 0px black, 
+                -2px -2px 0px black,
+                0px 0px 10px black; 
+        }
+
+        .footer
+        {
+            background: rgba(24, 4, 86);
+        }
+
+        .blue-bar table 
+        {
+            width: 100%;
+            text-align: center;
+            border-collapse: collapse;
+        }
+
+        .blue-bar td 
+        {
+            border-color: white;
+            border-style: solid;
+            border-width: 0px 0px 0px 3px;
+
+        }
+
+        .blue-bar td:first-child 
+        {
+            border-left: none; 
+        }
+
+        .logo {
+            text-align: left;
+            padding-left: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span
+        {
+            margin-left: 15px; 
+            margin-right: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            white-space: nowrap; 
+        }
+
+        .img-logo {
+            height: 100px;
+            width: 100px;
+        }
+
+        .nav-links 
+        {
+            padding-left: 50px;
+            text-align: left;
+        }
+
+        .nav-links a 
+        {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .right-icons {
+            text-align: right;
+            padding-right: 50px;
+        }
+
+        .img-side-icons {
+            height: 100px;
+            width: 200px;
+        }
+
+        .section-design
+        {
+            background-color: rgba(249, 249, 249, 0.9);
+            border-radius: 50px;
+            padding: 50px;
+            text-align: center;
+            border: 2px dotted #6aa9a4;
+            margin-top: 100px;
+            margin-bottom: 100px;
+         }
+
+        .section-design table {
+            width: 100%; 
+            border-spacing: 0;
+        }
+        
+        .section-design td {
+            padding: 15px;
+            vertical-align: middle;
+            text-align: center; 
+        }
+        
+        .section-design td:nth-child(1) {
+            text-align: left;
+        }
+        
+        .section-design td:nth-child(3) {
+            text-align: right; 
+        }
+        
+        .section-design img
+        {
+            width: 100%; 
+            height: auto; 
+            border-radius: 10px; 
+        }
+        
+        .section-design a {
+            color: #007bff;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        
+        .section-design a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+
+        .section-design p
+        {
+            font-family: 'Poppins', serif;
+            color: black;
+            text-shadow: none;
+        }
+    </style>
+
+    
+</head>
+<body>
+    <div class="blue-bar" id="blueBar">
+        <table>
+            <tr>
+                <td class="logo" width="20%">
+                    <img class="img-logo" src="C:\Users\User\Desktop\Welcome to Mandaue (5).png">
+                    <span>
+                        <div style="letter-spacing: normal;">Mandaue City</div>
+                        <div style="letter-spacing: 12px;">Tourism</div>
+                    </span>
+                </td>
+                <td class="nav-links" width="60%">
+                    <a href="index.htm">Home</a>
+                    <a href="#home">About Us</a>                    
+                    <a href="#attractions">Attractions</a>
+                    <a href="#events">Events & Festivals</a>
+                    <a href="#food&culture">Food & Culture</a>
+                    <a href="#contact">Contact</a>
+                </td>
+                <td class="right-icons" width="20%">
+                    <img class="img-side-icons" src="c:\Users\User\Desktop\Welcome to Mandaue (8).png" alt="Icon 1">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="content">
+        <section class="section-design">
+            <table width="100%">
+                <tr>
+                    <td width="30%">
+                        <img src="your-image-path.jpg" alt="Mantawi">
+                    </td>
+                    <td width="50%">
+                        <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                    </td>
+                    <td width="20%">
+                        <a href="#">See more >></a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+        <section class="section-design">
+            <table width="100%">
+                <tr>
+                    <td width="30%">
+                        <img src="your-image-path.jpg" alt="Panagtagbo">
+                    </td>
+                    <td width="50%">
+                        <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                    </td>
+                    <td width="20%">
+                        <a href="#">See more >></a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+        <section class="section-design">
+            <table width="100%">
+                <tr>
+                    <td width="30%">
+                        <img src="your-image-path.jpg" alt="Charter Day">
+                    </td>
+                    <td width="50%">
+                        <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                    </td>
+                    <td width="20%">
+                        <a href="#">See more >></a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+        <section class="section-design">
+            <table width="100%">
+                <tr>
+                    <td width="30%">
+                        <img src="your-image-path.jpg" alt="Halad Inasal">
+                    </td>
+                    <td width="50%">
+                        <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                    </td>
+                    <td width="20%">
+                        <a href="#">See more >></a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+        <section class="section-design">
+            <table width="100%">
+                <tr>
+                    <td width="30%">
+                        <img src="your-image-path.jpg" alt="Kabayo">
+                    </td>
+                    <td width="50%">
+                        <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                    </td>
+                    <td width="20%">
+                        <a href="#">See more >></a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+        <section class="section-design">
+            <table width="100%">
+                <tr>
+                    <td width="30%">
+                        <img src="your-image-path.jpg" alt="Pasko Sa Mandaue">
+                    </td>
+                    <td width="50%">
+                        <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                    </td>
+                    <td width="20%">
+                        <a href="#">See more >></a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+        <section class="section-design">
+                <table width="100%">
+                    <tr>
+                        <td width="30%">
+                            <img src="your-image-path.jpg" alt="Trade and Agro Fair">
+                        </td>
+                        <td width="50%">
+                            <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                        </td>
+                        <td width="20%">
+                            <a href="#">See more >></a>
+                        </td>
+                    </tr>
+                </table>
+        </section>
+        <section class="section-design">
+                <table width="100%">
+                    <tr>
+                        <td width="30%">
+                            <img src="your-image-path.jpg" alt="Tubod Festival">
+                        </td>
+                        <td width="50%">
+                            <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                        </td>
+                        <td width="20%">
+                            <a href="#">See more >></a>
+                        </td>
+                    </tr>
+                </table>
+        </section>
+        <section class="section-design">
+                <table width="100%">
+                    <tr>
+                        <td width="30%">
+                            <img src="your-image-path.jpg" alt="Sugat">
+                        </td>
+                        <td width="50%">
+                            <p>Lorem Ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.</p>
+                        </td>
+                        <td width="20%">
+                            <a href="#">See more >></a>
+                        </td>
+                    </tr>
+                </table>
+        </section>
+       
+    </div>
+    <div class="footer">
+
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur veritatis eos aspernatur deserunt at, quaerat reiciendis eius voluptatibus! Corporis, corrupti quo. Dolore voluptatum asperiores laborum consectetur minus perspiciatis, vero commodi.</p>
+
+    </div>
+
+    <script>
+        let lastScrollY = window.scrollY; 
+        const blueBar = document.getElementById('blueBar');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > lastScrollY) {
+                
+                blueBar.style.transform = 'translateY(-100%)';
+            } else {
+               
+                blueBar.style.transform = 'translateY(0)';
+            }
+            lastScrollY = window.scrollY; 
+        });
+    </script>
+</body>
+</html>
