@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Mandaue</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="landing.css">
+</head>
+<body>
+    <div class="blue-bar" id="blueBar">
+        <table>
+            <tr>
+                <td class="logo" width="20%">
+                    <img class="img-logo" src="Welcome to Mandaue (5).png">
+                    <span>
+                        <div style="letter-spacing: normal;">Mandaue City</div>
+                        <div style="letter-spacing: 12px;">Tourism</div>
+                    </span>
+                </td>
+                <td class="nav-links" width="60%">
+                    <a href="index.htm">Home</a>
+                    <a href="#home">About Us</a>                    
+                    <a href="#attractions">Attractions</a>
+                    <a href="events&festivals.html">Events & Festivals</a>
+                    <a href="food_culture.html">Food & Culture</a>
+                    <a href="#contact">Contact</a>
+                </td>
+                <td class="right-icons" width="20%">
+                    <img class="img-side-icons" src="Move Mandaue.png" alt="Move Mandaue">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="header">
+        <h1>Welcome to Mandaue</h1>
+        <p>Furniture Capital of the Philippines, Industrial City of Southern Philippines, Little Rich City</p>
+        <div class="nav-buttons">
+            <a href="#attractions">Attractions</a>
+            <a href="#events">Events & Festivals</a>
+            <a href="#food">Food & Culture</a>
+        </div>
+    </div>
+
+    <div class="pre-content">
+        <table>
+            <tr>
+                <td>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62799.24886534574!2d123.94501095!3d10.345639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a99889680ceefd%3A0xa9f911a1f5dda572!2sMandaue%20City%2C%20Cebu!5e0!3m2!1sen!2sph!4v1733278735669!5m2!1sen!2sph" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </td>
+                <td>
+                    <p>
+                        Mandaue City, founded in 1521, is a historic and vibrant destination known for its rich cultural heritage, 
+                        scenic waterfronts, and dynamic festivals like the Mantawi Festival. 
+                        <br><br>
+                        From its origins as a bustling 'Cove of Cebu' to its modern status as an industrial hub, Mandaue offers visitors a unique blend of history, 
+                        craftsmanship, and Cebuano hospitality.
+                    </p> 
+                    <br>
+                    <a href="#about">Learn More>></a>                
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="content1">
+        <h2>Explore Mandaue</h2>
+        <p>Discover the vibrant culture, iconic attractions, and unique culinary experiences that make Mandaue special.</p>
+
+        <section id="attractions" class="attractions-design">
+            <table>
+                <td width="50%">
+                    <h2>ATTRACTIONS</h2>
+                    <p>
+                        Wander Mandaue City's beautifully blend of history and modernity, with historical landmarks like the Mandaue City Hall 
+                        and National Shrine of Saint Joseph showcasing its cultural heritage.<br><br>
+                        
+                        The city also features vibrant shopping malls, dining spots, entertainment venues, and luxurious hotels, 
+                        offering a dynamic experience for both locals and visitors.
+                    </p>
+                    <button class="attractions-button" onclick="window.location.href='attractions.html';">See More>></button>
+                </td>
+                <td width="50%">
+                    <div class="slideshow-container">
+                        <!-- Main Image -->
+                        <div class="main-image">
+                            <img id="mainImage" src="twilight-roofdeck-lounge.jpg" alt="Main Slideshow Image">
+                            <div class="caption" id="imageCaption">Bai Hotel</div> <!-- Caption with default text -->
+                        </div>
+
+                        <div class="thumbnail-container-wrapper">
+                            <button class="arrow-btn arrow-btn-left"><<</button>
+                            <button class="arrow-btn arrow-btn-right">>></button>
+                            <div class="thumbnail-container">                                                       
+
+                                <img src="twilight-roofdeck-lounge.jpg" 
+                                    alt="Bai Hotel" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('twilight-roofdeck-lounge.jpg', 'Bai Hotel')">
+                        
+                                <img src="129099-Cebu.avif" 
+                                    alt="Cebu Landscape" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('129099-Cebu.avif', 'Cebu Landscape')">
+                        
+                                <img src="THE_Marcelo_Fernan_Bridge (2).jpg" 
+                                    alt="Marcelo Fernan Bridge" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('THE_Marcelo_Fernan_Bridge (2).jpg', 'Marcelo Fernan Bridge')">
+                        
+                                <img src="129100-Cebu.avif" 
+                                    alt="Cebu Skyline" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('129100-Cebu.avif', 'Cebu Skyline')">
+    
+                                <img src="twilight-roofdeck-lounge.jpg" 
+                                    alt="Bai Hotel" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('twilight-roofdeck-lounge.jpg', 'Bai Hotel')">
+                        
+                                <img src="129099-Cebu.avif" 
+                                    alt="Cebu Landscape" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('129099-Cebu.avif', 'Cebu Landscape')">
+                        
+                                <img src="THE_Marcelo_Fernan_Bridge (2).jpg" 
+                                    alt="Marcelo Fernan Bridge" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('THE_Marcelo_Fernan_Bridge (2).jpg', 'Marcelo Fernan Bridge')">
+                        
+                                <img src="129100-Cebu.avif" 
+                                    alt="Cebu Skyline" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('129100-Cebu.avif', 'Cebu Skyline')">
+    
+                                <img src="twilight-roofdeck-lounge.jpg" 
+                                    alt="Bai Hotel" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('twilight-roofdeck-lounge.jpg', 'Bai Hotel')">
+                        
+                                <img src="C129099-Cebu.avif" 
+                                    alt="Cebu Landscape" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('129099-Cebu.avif', 'Cebu Landscape')">
+                        
+                                <img src="THE_Marcelo_Fernan_Bridge (2).jpg" 
+                                    alt="Marcelo Fernan Bridge" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('THE_Marcelo_Fernan_Bridge (2).jpg', 'Marcelo Fernan Bridge')">
+                        
+                                <img src="129100-Cebu.avif" 
+                                    alt="Cebu Skyline" 
+                                    class="thumbnail" 
+                                    onclick="changeImage('129100-Cebu.avif', 'Cebu Skyline')">
+                                    
+                            </div>
+                        </div>
+                            
+                    </div>
+                                                                           
+                </td>
+            </table>
+            
+        </section>
+    </div>
+
+    <div class="content2"  id="events">
+        <h2>EVENTS & FESTIVALS</h2>
+        <section>
+            <div class="gallery-container">
+                <button class="arrow left" onclick="scrollGallery('left')">←</button>
+                <div class="gallery">
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                    <figure>
+                        <img src="twilight-roofdeck-lounge.jpg" alt="Gallery Image">
+                    </figure>
+                </div>
+                <button class="arrow right" onclick="scrollGallery('right')">→</button>
+            </div>                      
+        </section>
+        
+            <p>
+                Experience the vibrant energy of Mandaue through its iconic festivals like Fiesta sa Mandaue, 
+                where colorful parades and lively street dancing fill the streets, or the Mantawi Festival, a 
+                grand celebration of the city's rich heritage and unity. Don't miss the Panagtagbo, a gathering 
+                of culture, food, and music that brings the community together in true Mandaue style!
+            </p>
+            <button class="content2-button"><a href="events&festivals.html">See More>></a></button>
+    </div>
+
+    <div class="content1">
+        <section class="food-design" id="food">
+            <div id="container">
+                <div class="photobanner">
+                    <img src="fiesta.jpg" alt="Image 1">
+                    <img src="panagtagbo.jpeg" alt="Image 2">
+                    <img src="pasko.jpg" alt="Image 3">
+                    <img src="pistawan.jpeg" alt="Image 4">
+                    <img src="pistafor.jpg" alt="Image 5">
+                    <img src="pistasix.jpg" alt="Image 1">
+                    <img src="pistatwo.jpg" alt="Image 2">
+                    <img src="pistafayv.jpg" alt="Image 3">
+                    <img src="pistatres.jpg" alt="Image 4">
+                    <img src="paskofor.jpg" alt="Image 5">
+                    <img src="paskosix.jpg" alt="Image 1">
+                    <img src="paskotwo.jpg" alt="Image 2">
+                    <img src="paskowan.jpg" alt="Image 3">
+                    <img src="paskofive.jpg" alt="Image 4">
+                    <img src="paskothree.jpg" alt="Image 5">
+                    <img src="panagtagbodos.jpg" alt="Image 1">
+                    <img src="panagtagbofor.jpg" alt="Image 2">
+                    <img src="panagtagbosix.jpg" alt="Image 3">
+                    <img src="panagtagbouno.jpeg" alt="Image 4">
+                    <img src="panagtagbofive.jpg" alt="Image 5">
+                    <img src="panagtagbotres.jpg" alt="Image 1">
+                    <img src="fiesta.jpg" alt="Image 1">
+                    <img src="panagtagbo.jpeg" alt="Image 2">
+                    <img src="pasko.jpg" alt="Image 3">
+                    <img src="pistawan.jpeg" alt="Image 4">
+                    <img src="pistafor.jpg" alt="Image 5">
+                    <img src="pistasix.jpg" alt="Image 1">
+                </div>
+            </div>
+
+            <div class="food-inside">
+                <table>
+                    <tr>
+                        <td>
+                            <h2>FOOD & CULTURE</h2>
+                        </td>                        
+                    </tr>
+                    <tr>
+                        <td>
+                            <p>
+                                Explore Mandaue City, the vibrant heart of Cebu, where rich heritage meets culinary delights like bibingka, masareal, and the iconic lechon.
+                                <br>From historical landmarks to the lively Mantawi Festival, the city offers a perfect blend of culture, flavors, and warm hospitality.
+                            </p>
+                        </td>                        
+                    </tr>
+                    <tr>
+                        <td>
+                            <button class="food-inside-button" onclick="window.location.href='food_culture.html';">See More>></button>
+                        </td>                        
+                    </tr>
+                </table>
+            </div>              
+
+            <div id="container-bottom">
+                <div class="photobanner-bottom">
+                    <img src="fruitsnveg.jpg" alt="Image 1">
+                    <img src="lechon.jpg" alt="Image 2">
+                    <img src="masareal.jpg" alt="Image 3">
+                    <img src="matias_bbq.jpg" alt="Image 4">
+                    <img src="halohalo.jpg" alt="Image 5">
+                    <img src="bam-i.jpg" alt="Image 1">
+                    <img src="bibingka.jpg" alt="Image 2">
+                    <img src="larang.jpg" alt="Image 2">
+                    <img src="fruitsnveg.jpg" alt="Image 1">
+                    <img src="lechon.jpg" alt="Image 2">
+                    <img src="masareal.jpg" alt="Image 3">
+                    <img src="matias_bbq.jpg" alt="Image 4">
+                    <img src="halohalo.jpg" alt="Image 5">
+                    <img src="bam-i.jpg" alt="Image 1">
+                    <img src="bibingka.jpg" alt="Image 2">
+                    <img src="larang.jpg" alt="Image 2">
+                    <img src="fruitsnveg.jpg" alt="Image 1">
+                    <img src="lechon.jpg" alt="Image 2">
+                    <img src="masareal.jpg" alt="Image 3">
+                    <img src="matias_bbq.jpg" alt="Image 4">
+                    <img src="halohalo.jpg" alt="Image 5">
+                    <img src="bam-i.jpg" alt="Image 1">
+                    <img src="bibingka.jpg" alt="Image 2">
+                    <img src="larang.jpg" alt="Image 2">
+                    
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="footer">
+        <div class="footer-icons-description">
+            <table>
+                <tr>
+                    <td>
+                        <img class="footer-icons" src="About Icon.png" onclick="window.location.href='about.html';">
+                    </td>
+                    <td>                            
+                        <img class="footer-icons" src="Attractions Icon.png" onclick="window.location.href='about.html';">
+                    </td>
+                    <td>
+                        <img class="footer-icons" src="Events Icon.png" onclick="window.location.href='events&festivals.html';">
+                    </td>
+                    <td>
+                        <img class="footer-icons" src="Food Icon.png" onclick="window.location.href='food_culture.html';">
+                    </td>                        
+                    <td>
+                        <img class="footer-icons" src="Contact Icon.png" onclick="window.location.href='contact.html';">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <p class="footer-icons-description-text"><b>All About Mandaue City and Its History</b></p>
+                    </td>
+                    <td>
+                        <p class="footer-icons-description-text"><b>The City's Tourist Spots/ Attractions</b></p>
+                    </td>
+                    <td>
+                        <p class="footer-icons-description-text"><b>The City's Events and Festivities</b></p>
+                    </td>
+                    <td>
+                        <p class="footer-icons-description-text"><b>The City's Food Spots and Lifestyle</b></p>
+                    </td>
+                    <td>
+                        <p class="footer-icons-description-text"><b>Where to Contact Us</b></p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+        
+    </div>
+    <div class="footer-bottom">
+        <img class="footer-bottom-img-left" src="Welcome to Mandaue (5).png" alt="Footer Image"> 
+        <table class="mandaue-quote">
+            <tr>
+                <td class="nav-links" width="60%">
+                    <a href="index.htm">Home</a>
+                    <a href="#home">About Us</a>                    
+                    <a href="#attractions">Attractions</a>
+                    <a href="events&festivals.html">Events & Festivals</a>
+                    <a href="food_culture.html">Food & Culture</a>
+                    <a href="#contact">Contact</a>
+                </td>
+            </tr>
+        </table>        
+        <img class="footer-bottom-img-right" src="Move Mandaue.png" alt="Footer Image"> 
+    </div>
+    
+
+    <script>
+        let lastScrollY = window.scrollY; 
+        const blueBar = document.getElementById('blueBar');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > lastScrollY) {
+                
+                blueBar.style.transform = 'translateY(-100%)';
+            } else {
+               
+                blueBar.style.transform = 'translateY(0)';
+            }
+            lastScrollY = window.scrollY; 
+        });
+    </script>
+    <script>
+        function changeImage(imageSrc) 
+        {
+            const mainImage = document.getElementById("mainImage");
+            mainImage.src = imageSrc;
+    
+            const thumbnails = document.querySelectorAll(".thumbnail");
+            thumbnails.forEach((thumbnail) => {
+                if (thumbnail.src.includes(imageSrc)) {
+                    thumbnail.classList.add("active");
+                } else {
+                    thumbnail.classList.remove("active");
+                }
+            });
+        }
+    </script>
+    <script>
+        function changeImage(imageSrc, captionText) 
+        {
+            document.getElementById('mainImage').src = imageSrc;
+        
+            document.getElementById('imageCaption').textContent = captionText;
+        }
+    </script>
+    <script>
+        const leftArrow = document.querySelector('.arrow-btn-left');
+        const rightArrow = document.querySelector('.arrow-btn-right');
+        const thumbnailContainer = document.querySelector('.thumbnail-container');    
+        
+        leftArrow.addEventListener('click', () => {
+            thumbnailContainer.scrollBy({
+                left: -100, 
+                behavior: 'smooth'
+            });
+        });
+    
+        rightArrow.addEventListener('click', () => {
+            thumbnailContainer.scrollBy({
+                left: 100,  
+                behavior: 'smooth'
+            });
+        });
+    </script>
+    <script>
+        const gallery = document.querySelector('.gallery');
+        const figures = document.querySelectorAll('.gallery figure');
+        const figureWidth = 100;  
+        const gap = 10; 
+        let currentIndex = 2; 
+
+        function updateFigureSizes() {
+            figures.forEach((figure, index) => {
+                if (index === currentIndex) {
+                    figure.style.width = '400px';  
+                    figure.style.height = '400px';
+                } 
+                else if (index === (currentIndex + 1) || index === (currentIndex - 1)) {
+                    figure.style.width = '150px';  
+                    figure.style.height = '400px';
+                }
+                else {
+                    figure.style.width = '100px'; 
+                    figure.style.height = '400px';
+                }
+            });
+        }
+    
+        function scrollGallery(direction) {
+            const maxIndex = figures.length - 1;
+            const scrollStep = figureWidth + gap; 
+
+            if (direction === 'left' && currentIndex > 0) {
+                currentIndex--;  
+            } else if (direction === 'right' && currentIndex < maxIndex) {
+                currentIndex++;  
+            }
+        
+            const newScrollPosition = currentIndex * scrollStep;
+
+            gallery.scrollTo({
+                left: newScrollPosition,
+                behavior: 'smooth'
+            });
+
+            updateFigureSizes();
+        }
+
+        window.addEventListener('load', () => {
+            updateFigureSizes();  
+        });
+    </script>
+</body>
+</html>

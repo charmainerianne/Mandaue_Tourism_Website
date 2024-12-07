@@ -1,0 +1,270 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url(background.jpg);
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-attachment: fixed;
+    font-family:'Poppins', serif;
+    text-align: center;
+    padding: 0;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.blue-bar 
+{
+    background: linear-gradient(
+        rgba(24, 4, 86, 0.7), 
+        rgba(24, 4, 86, 0.001)
+    );
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.blue-bar table 
+{
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.blue-bar td 
+{
+    border-color: white;
+    border-style: solid;
+    border-width: 0px 0px 0px 3px;
+
+}
+
+.blue-bar td:first-child 
+{
+    border-left: none; 
+}
+
+.logo {
+    text-align: left;
+    padding-left: 50px;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.logo span
+{
+    margin-left: 15px; 
+    margin-right: 50px;
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap; 
+}
+
+.img-logo {
+    height: 100px;
+    width: 100px;
+}
+
+.nav-links 
+{
+    padding-left: 50px;
+    text-align: left;
+}
+
+.nav-links a 
+{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.right-icons {
+    text-align: right;
+    padding-right: 50px;
+}
+
+.img-side-icons {
+    height: auto;
+    width: 200px;
+}
+
+.local-foods{
+    margin: 100px 0 0 200px;
+    width: 70%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.local-foods img{
+    width: 10%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10%;
+    transition: all ease-in-out 0.5s;
+}
+
+.local-foods img:hover{
+    width: 30%;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.title{
+    text-align: center;
+    padding: 0;
+}
+
+.title h2{
+    font-size: 30px;
+    color: #333;
+    margin-top: 100px;
+    margin-bottom: -5px;
+}
+
+.diningspots{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.card{
+    width:325px;
+    background-color: #d5ffe7;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+}
+
+.card-content{
+    padding: 16px;
+}
+
+.card-content h3{
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.card-content p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.3;
+}
+
+.card-content .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    color: #fff;
+}
+
+img {
+    width: 360px;
+    height: 280px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h2{
+    text-align: center;
+}
+
+.cultures{
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    gap: 10px;
+    margin: 5px;
+}
+
+.row{
+    display:flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.images img:hover{
+    transform: scale(1.05);
+}
+
+.description{
+    flex-direction: row;
+    display:block;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    margin:auto;
+}
+
+.container{
+    padding: 0;
+}
+
+.slider-wrapper{
+    position: relative;
+    max-width: 30rem;
+    margin: 0 auto;
+}
+
+.slider{
+    display: flex;
+    aspect-ratio: 16/9;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+    border-radius: 0.5rem;
+    -ms-overflow-style: none;
+}
+
+.slider::-webkit-scrollbar{
+    display: none;
+}
+
+.slider img{
+    width: 300px;
+    height: 250px;
+    scroll-snap-align: start;
+    object-fit: cover;
+}
