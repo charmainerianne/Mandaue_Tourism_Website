@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Mandaue</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="runtest.css">
+</head>
+
+<body>
+    <div class="blue-bar" id="blueBar">
+        <table>
+            <tr>
+                <td class="logo" width="20%">
+                    <img class="img-logo" src="Welcome to Mandaue (5).png">
+                    <span>
+                        <div style="letter-spacing: normal;">Mandaue City</div>
+                        <div style="letter-spacing: 12px;">Tourism</div>
+                    </span>
+                </td>
+                <td class="nav-links" width="60%">
+                    <a href="index.htm">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="attractions.html">Attractions</a>
+                    <a href="events&festivals.html">Events & Festivals</a>
+                    <a href="food_culture.html">Food & Culture</a>
+                    <a href="#contact">Contact</a>
+                </td>
+                <td class="right-icons" width="20%">
+                    <img class="img-side-icons" src="Move Mandaue.png" alt="Move Mandaue">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="header-container">
+        <div class="header">
+            <h1>Contact Us</h1>
+            <p>Office & Socials</p>
+        </div>
+    </div>
+
+    <div class="content1-attractions-container">
+        <div class="attractions-design">
+            <table>
+                <tr>
+                    <td width="30%">
+                        <div class="event-card">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15701.05876194279!2d123.92433214838131!3d10.320689386825737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a999b240edc6ff%3A0xe1c1fd04dd5b1cbf!2sMandaue%20City%20Tourism%20Office!5e0!3m2!1sen!2sph!4v1735559432746!5m2!1sen!2sph"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </td>
+                    <td width="60%">
+                        <h2>Mandaue Tourism Office</h2>
+                        <p>
+                            <b><i>(Mandaue City Garden) Zamora St, Barangay Centro, Mandaue City, 6014,
+                                    Philippines.</i></b>
+                        </p>
+                        <p><br>📞 (032) 343 9092<br>
+                            ✉️ <a href="mailto:cmo@mandauecity.gov.ph">cmo@mandauecity.gov.ph</a><br>
+                            🕒 Monday - Friday: 8:00 AM - 5:00 PM</p>
+                        <br> <br> <br>
+
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="socials">
+        <h2>Stay Connected</h2>
+        <h3><b>Follow us on:<br></b></h3>
+        <table>
+            <tr>
+                <td width="50%">
+                    <div class="social-links">
+                        <img src="fb.png">
+                        <h4>Facebook:</h4>
+                        <br>
+                        <a href="https://www.facebook.com/@MandaueCityPublicInformationOffice/">Mandaue
+                            City Public Information Office</a> <br>
+
+                        <a href="https://www.facebook.com/mandaueflashreport//">Mandaue New
+                            Update</a> <br>
+
+                        <a href="https://www.facebook.com/ChooseMandaue/">Mandaue Investment
+                            Promotions Tourism Action Center</a> <br>
+
+                </td>
+                <td width="50%">
+                    <img src="insta.png">
+                    <h4>Instagram</h4>
+                    <br>
+                    <a href="https://www.instagram.com/explore/locations/53060580/mandaue-city-tourism-office/">Mandaue
+                        Tourism</a>
+
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <img class="footer-bottom-img-left" src="Move Mandaue.png" alt="Footer Image">
+        <p class="mandaue-quote">© 2024 Mandaue City Tourism. All Rights Reserved.</p>
+    </div>
+
+
+    <script>
+        let lastScrollY = window.scrollY;
+        const blueBar = document.getElementById('blueBar');
+
+
+        function handleScroll() {
+            const screenWidth = window.innerWidth;
+
+
+            if (screenWidth > 800) {
+                if (window.scrollY > lastScrollY) {
+
+                    blueBar.style.transform = 'translateY(-100%)';
+                } else {
+
+                    blueBar.style.transform = 'translateY(0)';
+                }
+                lastScrollY = window.scrollY;
+            } else {
+                blueBar.style.transform = 'translateY(0)';
+            }
+        }
+
+        window.addEventListener('scroll', handleScroll);
+
+        window.addEventListener('resize', handleScroll);
+    </script>
+    <script>
+        function changeImage(imageSrc) {
+            const mainImage = document.getElementById("mainImage");
+            mainImage.src = imageSrc;
+
+            const thumbnails = document.querySelectorAll(".thumbnail");
+            thumbnails.forEach((thumbnail) => {
+                if (thumbnail.src.includes(imageSrc)) {
+                    thumbnail.classList.add("active");
+                } else {
+                    thumbnail.classList.remove("active");
+                }
+            });
+        }
+    </script>
+    <script>
+        function changeImage(imageSrc, captionText) {
+            document.getElementById('mainImage').src = imageSrc;
+
+            document.getElementById('imageCaption').textContent = captionText;
+        }
+    </script>
+    <script>
+        const leftArrow = document.querySelector('.arrow-btn-left');
+        const rightArrow = document.querySelector('.arrow-btn-right');
+        const thumbnailContainer = document.querySelector('.thumbnail-container');
+
+        leftArrow.addEventListener('click', () => {
+            thumbnailContainer.scrollBy({
+                left: -100,
+                behavior: 'smooth'
+            });
+        });
+
+        rightArrow.addEventListener('click', () => {
+            thumbnailContainer.scrollBy({
+                left: 100,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+    <script>
+        const gallery = document.querySelector('.gallery');
+        const figures = document.querySelectorAll('.gallery figure');
+        const figureWidth = 100; // Accurate figure width
+        const gap = 10; // Accurate gap between figures
+        let currentIndex = 2; // Start at the 3rd figure
+
+        // Function to check if it's mobile view
+        function isMobileView() {
+            return window.innerWidth <= 768; // Define mobile threshold
+        }
+
+        // Desktop behavior
+        function updateDesktopFigureSizes() {
+            figures.forEach((figure, index) => {
+                if (index === currentIndex) {
+                    figure.style.width = '400px';
+                    figure.style.height = '400px';
+                } else if (index === currentIndex - 1 || index === currentIndex + 1) {
+                    figure.style.width = '150px';
+                    figure.style.height = '400px';
+                } else {
+                    figure.style.width = '100px';
+                    figure.style.height = '400px';
+                }
+            });
+        }
+
+        // Mobile behavior
+        function updateMobileFigureSizes() {
+            figures.forEach((figure) => {
+                figure.style.width = '30vw'; // Uniform width for mobile
+                figure.style.height = '200px'; // Uniform height for mobile
+            });
+
+            gallery.style.width = '37%'; // Full gallery width for mobile
+            gallery.style.overflowX = 'auto'; // Enable horizontal scroll
+        }
+
+        // Unified function to handle sizing logic
+        function updateFigureSizes() {
+            if (isMobileView()) {
+                updateMobileFigureSizes();
+            } else {
+                gallery.style.width = ''; // Reset gallery width for desktop
+                gallery.style.overflowX = ''; // Reset overflow behavior for desktop
+                updateDesktopFigureSizes();
+            }
+        }
+
+        // Desktop scroll logic
+        function scrollGalleryDesktop(direction) {
+            const maxIndex = figures.length - 1; // Maximum index
+            const scrollStep = figureWidth + gap; // Calculate scroll step
+
+            // Update currentIndex based on direction
+            if (direction === 'left' && currentIndex > 0) {
+                currentIndex--;
+            } else if (direction === 'right' && currentIndex < maxIndex) {
+                currentIndex++;
+            }
+
+            // Scroll the gallery to the current index
+            const newScrollPosition = currentIndex * scrollStep;
+            gallery.scrollTo({
+                left: newScrollPosition,
+                behavior: 'smooth',
+            });
+
+            updateDesktopFigureSizes(); // Update figure sizes after scrolling
+        }
+
+        // Mobile-specific scroll logic
+        function scrollGalleryMobile() {
+            // No arrow functionality in mobile view; horizontal scroll is manual
+        }
+
+        // Initialization function to set up the gallery
+        function initializeGallery() {
+            updateFigureSizes(); // Update sizes based on initial view
+
+            // Add/remove arrow functionality based on view
+            if (isMobileView()) {
+                document.querySelector('.arrow.left').style.display = 'none';
+                document.querySelector('.arrow.right').style.display = 'none';
+            } else {
+                document.querySelector('.arrow.left').style.display = '';
+                document.querySelector('.arrow.right').style.display = '';
+            }
+        }
+
+        // Event listeners for desktop
+        document.querySelector('.arrow.left').addEventListener('click', () => {
+            if (!isMobileView()) scrollGalleryDesktop('left');
+        });
+        document.querySelector('.arrow.right').addEventListener('click', () => {
+            if (!isMobileView()) scrollGalleryDesktop('right');
+        });
+
+        // Initialize on load and resize
+        window.addEventListener('load', initializeGallery);
+        window.addEventListener('resize', initializeGallery);
+
+
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const blueBar = document.querySelector(".blue-bar");
+            const toggleButton = document.createElement("button");
+
+            // Create a toggle button
+            toggleButton.textContent = "☰";
+            toggleButton.style.position = "fixed";
+            toggleButton.style.top = "1.9rem";
+            toggleButton.style.left = "1rem";
+            toggleButton.style.background = "rgba(24, 4, 86)";
+            toggleButton.style.borderRadius = "5%";
+            toggleButton.style.border = "none";
+            toggleButton.style.color = "white";
+            toggleButton.style.fontSize = "1.5rem";
+            toggleButton.style.zIndex = "1100";
+            toggleButton.style.cursor = "pointer";
+
+            document.body.appendChild(toggleButton);
+
+            // Initially hide the button for desktop/tablet
+            toggleButton.style.display = "none";
+
+            // Toggle sidebar on button click
+            toggleButton.addEventListener("click", function () {
+                blueBar.classList.toggle("open");
+            });
+
+            // Show or hide toggle button based on screen size
+            function handleResize() {
+                const screenWidth = window.innerWidth;
+                if (screenWidth <= 850) { // Mobile view
+                    toggleButton.style.display = "block"; // Show button
+                } else { // Desktop/tablet view
+                    toggleButton.style.display = "none"; // Hide button
+                }
+            }
+
+            // Run the function on page load
+            handleResize();
+
+            // Run the function on window resize
+            window.addEventListener("resize", handleResize);
+        });
+
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            function adjustNavButtons() {
+                const navButtons = document.querySelector(".nav-buttons");
+                const links = navButtons ? navButtons.querySelectorAll("a") : null;
+                const screenWidth = window.innerWidth;
+
+                if (navButtons && links) {
+                    if (screenWidth <= 800) { // Mobile view
+                        navButtons.style.display = "grid"; // Use grid layout
+                        navButtons.style.gridTemplateColumns = "repeat(3, auto)"; // 3 equal columns
+                        navButtons.style.gap = "0.5rem"; // Adjust spacing between buttons
+                        navButtons.style.justifyContent = "center"; // Center-align items
+                        navButtons.style.justifyItems = "center"; // Center each button
+
+                        // Set specific styles for the 4th button
+                        links[3].style.gridColumn = "1 / -1"; // Make it span all 3 columns
+                    } else { // Tablet and laptop view
+                        navButtons.style.display = "flex"; // Use flex layout
+                        navButtons.style.flexDirection = "row"; // Arrange links horizontally
+                        navButtons.style.gap = "1.25rem"; // Restore original spacing
+                        navButtons.style.justifyContent = "initial"; // Default alignment
+
+                        // Reset styles for the 4th button
+                        links[3].style.gridColumn = "auto"; // Reset column span
+                    }
+                }
+            }
+
+            // Run on load
+            adjustNavButtons();
+
+            // Run on resize
+            window.addEventListener("resize", adjustNavButtons);
+        });
+
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            function adjustFooterCells() {
+                const footerCells = document.querySelectorAll(".footer td");
+                const screenWidth = window.innerWidth;
+
+                if (screenWidth <= 850) { // Mobile view
+                    footerCells.forEach(cell => cell.classList.add("stack"));
+                } else { // Tablet and laptop view
+                    footerCells.forEach(cell => cell.classList.remove("stack"));
+                }
+            }
+
+            // Run on load
+            adjustFooterCells();
+
+            // Run on resize
+            window.addEventListener("resize", adjustFooterCells);
+        });
+    </script>
+</body>
+
+</html>
